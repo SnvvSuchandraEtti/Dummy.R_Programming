@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="screenshots/hero-banner.svg" alt="R Exercises Field Guide" width="100%" />
+</p>
+
 # R Exercises Field Guide (`Dummy.R_Programming`)
 
 Eighteen standalone R coursework scripts with bug fixes, plain-English explanations, SVG chart previews, and a zero-dependency interactive browser guide.
